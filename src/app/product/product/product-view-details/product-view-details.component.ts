@@ -17,7 +17,16 @@ export class ProductViewDetailsComponent {
   isLoading = true;
   showEditPopup = false;
   isEditOpen = false;
-  categories: any = [];
+  categories: any =  [
+    "Mobiles",
+    "Laptops",
+    "Headphones",
+    "Earbuds",
+    "sound bars",
+    "Speakers"
+  ]
+
+  
   constructor(
     private route: ActivatedRoute,
     private productService: ProductService
@@ -25,9 +34,6 @@ export class ProductViewDetailsComponent {
 
   ngOnInit(): void {
     this.loadProductDetails();
-    this.productService.getCategories().subscribe((cats) => {
-      this.categories = cats;
-    });
   }
 
   loadProductDetails() {

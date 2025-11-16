@@ -28,7 +28,5 @@ export class ProductService {
    sendSearch(text: string) {
     this.searchSubject.next(text);
   }
-  getCategories() {
-  return this.http.get<string[]>(environment.apiUrl + '/categories');
-}
+
 }
