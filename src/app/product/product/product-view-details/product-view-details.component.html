@@ -1,0 +1,49 @@
+
+@if(product){
+<div>
+  <span class="material-icons back-icon back-btn" (click)="goBack()">arrow_back</span>
+</div>
+
+<div *ngIf="product" class="product-details">
+
+  <h2 class="product-details-title">{{ product.name }}</h2>
+
+  <img 
+    class="product-details-image"
+    [src]="product.image" 
+    alt="{{ product.name }}" 
+  />
+
+  <p class="product-details-field">
+    <span class="product-details-field-label">Category:</span> {{ product.category }}
+  </p>
+
+  <p class="product-details-field">
+    <span class="product-details-field-label">Price:</span> ₹{{ product.price }}
+  </p>
+
+  <p class="product-details-field">
+    <span class="product-details-field-label">Status:</span> {{ product.status }}
+  </p>
+
+  <p class="product-details-field">
+    <span class="product-details-field-label">Stock:</span> {{ product.stock }}
+  </p>
+
+  <p class="product-details-field">
+    <span class="product-details-field-label">Description:</span> {{ product.description }}
+  </p>
+
+  <button class="product-details-button" (click)="editProduct()">Edit Product</button>
+</div>
+}@else{
+  <p>Loading product details...</p>
+}
+
+
+<app-edit-product
+  *ngIf="isEditOpen"
+  [product]="product"
+  [categories]="categories"
+  (closePopup)="onPopupClose($event)">
+</app-edit-product>

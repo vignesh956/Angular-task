@@ -1,0 +1,20 @@
+<div class="header-container header-wrapper">
+
+  <div class="header-left" (click)="goToList()" style="cursor:pointer;">
+    <h2 class="title">Product Management</h2>
+    <p class="title-sub">Product List</p>
+  </div>
+  <div class="header-right">
+    <app-search-input class="w-full search-input" placeholder="Search products..." (search)="onSearch($event)">
+    </app-search-input>
+  </div>
+  <div class="header-actions">
+    <div class="signin-btn bell-Info">
+      <span class="material-icons bell-icon">notifications_none</span>
+    </div>
+    <button class="signin-btn">
+      <span class="material-icons user-icon">person_outline</span>
+      Sign in
+    </button>
+  </div>
+</div>

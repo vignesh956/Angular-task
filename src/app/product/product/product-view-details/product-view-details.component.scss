@@ -1,0 +1,300 @@
+.product-details {
+    max-width: 37px;
+    margin: 0px auto 40px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    font-family: "Inter", sans-serif;
+}
+
+.product-details h2 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.product-details img {
+    width: 100%;
+    max-height: 80px;
+    object-fit: contain;
+    border-radius: 14px;
+    background: #f5f5f5;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.product-details p {
+  margin: 8px 0;
+  font-size: 15px;
+  color: #333;
+}
+
+.product-details strong {
+  font-weight: 600;
+  color: #000;
+}
+
+.product-details button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.product-details button:hover {
+  background: #333;
+}
+
+.product-details p:empty {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .product-details {
+    padding: 18px;
+  }
+
+  .product-details h2 {
+    font-size: 22px;
+  }
+}
+
+.back-btn{
+  font-size: 35px;
+    margin-left: 145px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+
+.product-details {
+  max-width: 485px;
+  margin: 0 auto 40px;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: "Inter", sans-serif;
+
+  &-title {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #111;
+  }
+
+  &-image {
+    width: 100%;
+    max-height: 160px;
+    object-fit: contain;
+    border-radius: 14px;
+    background: #f5f5f5;
+    padding: 10px;
+    margin-bottom: 20px;
+  }
+
+  &-field {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #333;
+
+    &:empty {
+      display: none;
+    }
+
+    &-label {
+      font-weight: 600;
+      color: #000;
+    }
+  }
+
+  &-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #111;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.2s ease;
+
+    &:hover {
+      background: #333;
+    }
+  }
+
+  @media (max-width: 600px) {
+    padding: 18px;
+
+    &-title {
+      font-size: 22px;
+    }
+  }
+}
+
+.back-btn {
+  font-size: 35px;
+  margin-left: 145px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+
+
+// .product-details {
+//   max-width: 485px;
+//   margin: 0 auto 40px;
+//   padding: 25px;
+//   background: #ffffff;
+//   border-radius: 16px;
+//   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+//   font-family: "Inter", sans-serif;
+
+//   &-title {
+//     font-size: 20px; 
+//     font-weight: 600;
+//     margin-bottom: 15px;
+//     color: #111;
+//   }
+
+//   &-image {
+//     width: 100%;
+//     max-height: 120px; 
+//     object-fit: contain;
+//     border-radius: 14px;
+//     background: #f5f5f5;
+//     padding: 10px;
+//     margin-bottom: 20px;
+//   }
+
+//   &-field {
+//     margin: 6px 0;
+//     font-size: 14px; 
+//     color: #333;
+
+//     &:empty {
+//       display: none;
+//     }
+
+//     &-label {
+//       font-weight: 600;
+//       color: #000;
+//     }
+//   }
+
+//   &-button {
+//     width: 100%;
+//     padding: 12px; 
+//     margin-top: 20px;
+//     border: none;
+//     border-radius: 10px;
+//     font-size: 14px;
+//     background: #111;
+//     color: #fff;
+//     cursor: pointer;
+//     transition: 0.2s ease;
+
+//     &:hover {
+//       background: #333;
+//     }
+//   }
+
+//   @media (min-width: 480px) {
+//     padding: 18px;
+
+//     &-title {
+//       font-size: 22px;
+//     }
+
+//     &-image {
+//       max-height: 140px;
+//     }
+
+//     &-field {
+//       font-size: 15px;
+//     }
+
+//     &-button {
+//       padding: 14px;
+//       font-size: 15px;
+//     }
+//   }
+
+//   // Medium tablets / small laptops
+//   @media (min-width: 768px) {
+//     padding: 22px;
+
+//     &-title {
+//       font-size: 24px;
+//     }
+
+//     &-image {
+//       max-height: 160px;
+//     }
+
+//     &-field {
+//       font-size: 15px;
+//     }
+
+//     &-button {
+//       padding: 14px;
+//       font-size: 15px;
+//     }
+//   }
+
+//   // Large screens / desktops
+//   @media (min-width: 1024px) {
+//     max-width: 600px;
+//     padding: 25px;
+
+//     &-title {
+//       font-size: 26px;
+//     }
+
+//     &-image {
+//       max-height: 180px;
+//     }
+
+//     &-field {
+//       font-size: 16px;
+//     }
+
+//     &-button {
+//       padding: 16px;
+//       font-size: 16px;
+//     }
+//   }
+// }
+
+// // Back button
+// .back-btn {
+//   font-size: 28px; 
+//   margin-left: 100px;
+//   margin-top: 20px;
+//   cursor: pointer;
+
+//   @media (min-width: 480px) {
+//     font-size: 30px;
+//     margin-left: 120px;
+//   }
+
+//   @media (min-width: 768px) {
+//     font-size: 33px;
+//     margin-left: 140px;
+//   }
+
+//   @media (min-width: 1024px) {
+//     font-size: 35px;
+//     margin-left: 145px;
+//   }
+// }

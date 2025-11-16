@@ -1,0 +1,57 @@
+<div class="filter-sort-container">
+  <!-- Category Filter -->
+ <div class="category-info">
+   <label class="category-info-label">
+    Category:
+  </label>
+  <select (change)="onCategoryChange($event)" class="category-info-select">
+      <option value="">All</option>
+      <option *ngFor="let c of categories" [value]="c">{{ c }}</option>
+    </select>
+ </div>
+
+  <!-- Sort by Price -->
+<div class="category-info">
+    <label class="category-info-label">
+    Sort by Price:
+  </label>
+  <select (change)="onSortChange($event)" class="category-info-select">
+      <option value="">Default</option>
+      <option value="asc">Low to High</option>
+      <option value="desc">High to Low</option>
+    </select>
+</div>
+</div>
+
+<div class="product-grid">
+   <app-card 
+    [products]="products"
+    (details)="viewDetails($event)">
+  </app-card>
+</div>
+
+<div class="pagination-container">
+
+  <button class="nav-btn"
+          (click)="previousPage()"
+          [disabled]="currentPage === 1">
+    ‹
+  </button>
+
+  <button *ngFor="let page of pages"
+          class="page-btn"
+          [class.active]="currentPage === page"
+          [disabled]="page === '…'"
+          (click)="goToPage(page)">
+    {{ page }}
+  </button>
+
+  <button class="nav-btn"
+          (click)="nextPage()"
+          [disabled]="currentPage === totalPages">
+    ›
+  </button>
+
+</div>
+
+

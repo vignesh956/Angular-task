@@ -1,0 +1,31 @@
+<div class="card-main-info">
+    @for(product of products; track product.id){
+<div class="card">
+  <div class="image-box">
+<img [src]="product.image" width="100" height="100">
+    <button class="wishlist"><i class="fa fa-heart-o"></i></button>
+  </div>
+
+  <div class="content">
+    <h3 class="name">{{ product.name }}</h3>
+
+    <div class="rating">
+      <span>0.0</span>
+      <span class="stars">★★★★★</span>
+    </div>
+
+    <div class="location">
+      <i class="fa fa-map-marker"></i> In Stock: {{ product.stock }}
+    </div>
+
+    <p class="description">{{ product.description }}</p>
+
+    <div class="footer">
+      <div class="price">₹{{ product.price }}</div>
+      <button class="view-btn" (click)="viewDetails(product.id)">View</button>
+    </div>
+  </div>
+</div>
+}
+</div>
+

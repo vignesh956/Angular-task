@@ -1,0 +1,112 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Apple iPhone 15",
+      "category": "Mobiles",
+      "price": 79999,
+      "status": "Active",
+      "stock": 120,
+      "image": "assets/a.png",
+      "description": "Latest generation smartphone with powerful processor"
+    },
+    {
+      "id": "2",
+      "name": "Bolt Soundbar 3000",
+      "category": "sound bars",
+      "price": 74999,
+      "status": "Active",
+      "stock": 80,
+      "image": "assets/sound2.jpg",
+      "description": "Immersive sound bar with deep bass and clarity"
+    },
+    {
+      "id": "3",
+      "name": "Sony WH-1000",
+      "category": "Headphones",
+      "price": 29999,
+      "status": "Active",
+      "stock": 50,
+      "image": "assets/head2.jpg",
+      "description": "Premium noise-cancelling over-ear headphones"
+    },
+    {
+      "id": "4",
+      "name": "Dell XPS 13",
+      "category": "Laptops",
+      "price": 124999,
+      "status": "Active",
+      "stock": 20,
+      "image": "assets/laptop5.jpg",
+      "description": "High-performance laptop suitable for work and entertainment"
+    },
+    {
+      "id": "5",
+      "name": "boat ear buds",
+      "category": "Earbuds",
+      "price": 1400,
+      "status": "Active",
+      "stock": 300,
+      "image": "assets/earbuds1.jpg",
+      "description": "Lightweight true wireless earbuds with rich bass"
+    },
+    {
+      "id": "6",
+      "name": "HP Pavilion 15",
+      "category": "Laptops",
+      "price": 67999,
+      "status": "Active",
+      "stock": 40,
+      "image": "assets/laptop2.jpg",
+      "description": "High-performance laptop suitable for work and entertainment"
+    },
+    {
+      "id": "7",
+      "name": "Lenovo ThinkPad X1",
+      "category": "Laptops",
+      "price": 139999,
+      "status": "Inactive",
+      "stock": 15,
+      "image": "assets/laptop5.jpg",
+      "description": "High-performance laptop suitable for work and entertainment"
+    },
+    {
+      "id": "8",
+      "name": "OnePlus Buds Pro",
+      "category": "Earbuds",
+      "price": 9999,
+      "status": "Active",
+      "stock": 200,
+      "image": "assets/earbuds2.jpg",
+      "description": "Lightweight true wireless earbuds with rich bass"
+    },
+    {
+      "id": "9",
+      "name": "JBL Flip 6",
+      "category": "Speakers",
+      "price": 12999,
+      "status": "Active",
+      "stock": 60,
+      "image": "assets/a.png",
+      "description": "Portable Bluetooth speaker with powerful bass"
+    },
+    {
+      "id": "10",
+      "name": "Logitech MX Master 3",
+      "category": "sound bars",
+      "price": 8499,
+      "status": "Active",
+      "stock": 110,
+      "image": "assets/sound1.jpg",
+      "description": "Immersive sound bar with deep bass and clarity"
+    }
+  ],
+  "categories": [
+    "Mobiles",
+    "Laptops",
+    "Headphones",
+    "Earbuds",
+    "sound bars",
+    "Speakers"
+  ]
+}

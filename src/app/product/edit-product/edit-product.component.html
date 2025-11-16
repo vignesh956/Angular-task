@@ -1,0 +1,42 @@
+<div class="overlay">
+  <div class="modal">
+
+    <h2>Edit Product</h2>
+
+    <form [formGroup]="editForm" (ngSubmit)="save()">
+
+      <label>Name</label>
+      <input type="text" formControlName="name" />
+      <p class="error" *ngIf="editForm.get('name')?.invalid && editForm.get('name')?.touched">
+        Name is required
+      </p>
+
+      <label>Category</label>
+      <select formControlName="category">
+        <option *ngFor="let c of categories" [value]="c">{{ c }}</option>
+      </select>
+
+      <label>Price</label>
+      <input type="number" formControlName="price" />
+      <p class="error" *ngIf="editForm.get('price')?.invalid && editForm.get('price')?.touched">
+        Price must be positive
+      </p>
+
+      <label>Status</label>
+      <div class="radio-group">
+        <label><input type="radio" value="Active" formControlName="status" /> Active</label>
+        <label><input type="radio" value="Inactive" formControlName="status" /> Inactive</label>
+      </div>
+
+      <label>Description</label>
+      <textarea rows="3" formControlName="description"></textarea>
+
+      <div class="actions">
+        <button type="button" class="cancel" (click)="close()">Cancel</button>
+        <button type="submit" class="save" [disabled]="editForm.invalid">Save</button>
+      </div>
+
+    </form>
+
+  </div>
+</div>
