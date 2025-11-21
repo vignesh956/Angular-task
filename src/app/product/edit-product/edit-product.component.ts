@@ -25,23 +25,7 @@ export class EditProductComponent {
   constructor(private productService: ProductService) {}
 
   ngOnInit() {
-  //   this.editForm = new FormGroup({
-  //     name: new FormControl(this.product.name, Validators.required),
-  //     category: new FormControl(this.product.category),
-  //     price: new FormControl(this.product.price, [
-  //       Validators.required,
-  //       Validators.min(1),
-  //     ]),
-  //     status: new FormControl(this.product.status),
-  //     description: new FormControl(this.product.description),
-  //   });
-  //     this.editForm.patchValue({
-  //   name: this.product.name,
-  //   category: this.product.category,
-  //   price: this.product.price,
-  //   status: this.product.status,
-  //   description: this.product.description
-  // });
+ 
   this.editForm = new FormGroup({
     name: new FormControl(this.product.name, Validators.required),
     category: new FormControl(this.product.category),
